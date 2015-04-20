@@ -1,0 +1,6 @@
+# [[Xem bóng đá trực tiếp](http://bongdamoi.com)] - ## Xem các trận đấu đỉnh cao không còn là nỗi lo của những người không có tivi và K+. Chúng tôi cung cấp các trận đấu đỉnh cao của thế giới với các giải bóng đá hàng đầu như Ngoại hạng Anh, Tây Ban Nha, Champions League, Serie A, Bundesliga...
+### Ngoài ra còn hàng loạt các video xã hội hấp dẫn luôn được cập nhật nóng hổi nhất.
+### Đến với bongdamoi.vn để tận hưởng những phút giây đắm chìm cùng trái bóng tròn. Trang web đã tích hợp và sẵn sàng hoạt động trên các thiết bị di động, máy tính bảng, tablet... Bạn sẽ không lo bỏ lỡ bất kỳ một giây phút nào bởi những tình huống giật lag trước kia. Thay vào đó là việc tận hưởng trọn vẹn trận đấu và giành sức chém gió cùng bạn bè.
+### Đặc biệt là các dịch vụ hoàn toàn miễn phí và đáp ứng được những mạng Internet chậm nhất Việt Nam hiện nay.
+### Cùng đến với: bongdamoi.vn và cùng đắm chìm trong thế giới thể thao.
+[Xem bóng đá trực tiếp](bongdamoi.com/xem-truc-tiep/manchester-city-vs-west-ham?link=1) | [xem bóng đá ngoại hạng Anh](bongdamoi.com/xem-truc-tiep/newcastle-vs-tottenham?link=1) | [Trực tiếp bóng đá K+ không giật](bongdamoi.com/xem-truc-tiep/inter-milan-vs-ac-milan?link=1)
